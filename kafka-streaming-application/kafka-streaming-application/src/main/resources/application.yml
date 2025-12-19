@@ -1,0 +1,13 @@
+spring:
+  kafka:
+    streams:
+      application-id: financial-streams-app
+      bootstrap-servers: localhost:9092
+      properties:
+        processing.guarantee: exactly_once_v2
+        default.key.serde: org.apache.kafka.common.serialization.Serdes$StringSerde
+        default.value.serde: org.apache.kafka.common.serialization.Serdes$StringSerde
+logging:
+  level:
+    org.apache.kafka.streams: INFO
+    org.springframework.kafka: INFO
